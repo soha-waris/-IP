@@ -38,7 +38,7 @@ IP Tracker Pro is an advanced command-line cybersecurity tool that lets you inve
 ## 📁 Project Structure
 
 ```
-IP-Tracker-Pro/
+IP-Tracker-Advance/
 │
 ├── main.py            → Entry point — start the program from here
 ├── ip_lookup.py       → Core IP geolocation logic
